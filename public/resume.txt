@@ -1,0 +1,143 @@
+PRATIK GUPTA
+Junior DevOps Engineer | Cloud Engineer
+AWS, Kubernetes, Terraform, CI/CD, Docker, Linux
+Mumbai, Maharashtra, India
+
+guptapratik304@gmail.com
+https://devopschamp.vercel.app
+https://github.com/Pratik543
+https://www.linkedin.com/in/pratik-k-gupta/
+https://x.com/PratikG67
+https://youtube.com/@dev0pschamp_official
+
+
+SUMMARY
+Junior DevOps Engineer with a 6-month DevOps internship and hands-on
+experience in CI/CD pipeline automation, Infrastructure as Code (IaC),
+containerization, and cloud infrastructure on AWS. Skilled in building and
+maintaining pipelines for Java (Spring Boot), Go, and Node.js applications
+using Jenkins, GitHub Actions, Docker, and Kubernetes. Experienced with
+Terraform, Ansible, and GitOps workflows, DevSecOps practices (SonarQube,
+Trivy, OWASP Dependency Check), and monitoring and observability with
+Prometheus and Grafana. Strong Linux system administration and Bash
+scripting foundation. Seeking a DevOps Engineer / Cloud Engineer / Site
+Reliability role to improve deployment reliability, automation, and
+system uptime.
+
+
+SKILLS
+
+CI/CD & Automation       Jenkins (Declarative Pipelines), GitHub Actions,
+                         GitOps, Git, GitHub, Maven, Release Management,
+                         Deployment Automation
+Cloud & IaC              AWS (EC2, VPC, S3, IAM, CodePipeline), Terraform,
+                         Ansible, Configuration Management, Automated
+                         Provisioning, High Availability
+Containers               Docker, Docker Compose, Kubernetes (kubectl, kind),
+                         Microservices, Liveness/Readiness Probes,
+                         Rolling Updates
+DevSecOps & Security     SonarQube, Trivy, OWASP Dependency Check, Nexus
+                         Repository, RBAC, Shift-Left Security,
+                         Vulnerability Scanning, Secrets Management
+Networking & Web         Nginx, Caddy, Traefik, Apache Tomcat, Reverse
+                         Proxy, Load Balancing, TLS/SSL, Let's Encrypt,
+                         DNS, HTTP/HTTPS
+Monitoring               Prometheus, Grafana, cAdvisor, node_exporter,
+                         Blackbox Exporter, Uptime Kuma, Dozzle, Alerting,
+                         Load Testing (k6)
+OS & Scripting           Linux (Ubuntu, RHEL), Bash Scripting, Linux System
+                         Administration, Shell, CLI Tools, YAML
+Programming & Databases  Go, Python, Java (Spring Boot), Node.js,
+                         Express.js, REST APIs, React, MySQL, MongoDB
+AI & Productivity        Claude Code, AI agents for workflow automation
+
+
+EXPERIENCE
+
+DevOps Engineer Intern @ StarAgile (Remote, 6 months)
+  - Provisioned and managed AWS EC2 instances running Apache Tomcat,
+    designing highly available, scalable architectures for Spring Boot
+    applications.
+  - Automated infrastructure provisioning and configuration management
+    with Terraform and Ansible, creating reproducible dev and staging
+    environments.
+  - Containerized applications with Docker and deployed them on
+    Kubernetes clusters to orchestrate scalable, resilient microservices.
+  - Implemented monitoring and alerting with Prometheus and Grafana
+    dashboards, tracking application performance and enabling proactive,
+    threshold-based incident detection.
+  - Built and maintained CI/CD pipelines to automate build, test, and
+    deployment workflows, reducing manual release effort.
+  Certificate: https://t.ly/XClJo
+
+
+PROJECTS
+
+Statusboard - DevOps & Observability Platform
+  Terraform, Ansible, AWS, Docker, Prometheus, Grafana
+  - Provisioned AWS infrastructure with Terraform and configured EC2 hosts
+    with Ansible, deploying a 3-tier React/Express/MongoDB app with Docker
+    Compose behind a Caddy reverse proxy with automated Let's Encrypt TLS.
+  - Built a 6-tool observability stack: Prometheus, Grafana, cAdvisor,
+    node_exporter, Blackbox Exporter, and Uptime Kuma, secured with HTTP
+    basic auth across 3 live subdomains.
+  - Load tested the API with k6 and simulated error and latency scenarios
+    to validate real-time metrics and alerting.
+  https://github.com/Pratik543/statusboard-advanced-devops-and-observability
+
+Task Master Pro - DevSecOps CI/CD Pipeline
+  Jenkins, SonarQube, Trivy, Nexus, Docker, Kubernetes, Terraform
+  - Designed a 7-stage Jenkins declarative pipeline for a Spring Boot app:
+    Maven build and test, SonarQube quality gate, OWASP Dependency Check,
+    Nexus artifact repository, Docker build with Trivy scan, Docker Hub
+    push, and Kubernetes deployment.
+  - Integrated GitHub Actions as the CD trigger for image tagging and
+    releases; provisioned the AWS environment (VPC, Jenkins
+    controller/agent, Kubernetes nodes) with Terraform.
+  - Applied shift-left security: Jenkins RBAC, multi-stage Dockerfiles,
+    and automated security scanning throughout the pipeline.
+  https://github.com/Pratik543/task-master-pro
+
+SkillPulse - GitOps CI/CD on Kubernetes
+  GitHub Actions, Docker, Kubernetes (kind), Go, Terraform, AWS
+  - Implemented CI/CD across 3 GitHub Actions workflows for a Go, MySQL,
+    and Nginx app: immutable SHA-tagged images, SSH deployment to AWS EC2,
+    and GitOps-style manifest updates to a 3-node kind cluster.
+  - Applied liveness/readiness probes, rolling updates, rollback
+    strategies, and secrets management, with Terraform provisioning of
+    VPC and EC2.
+  https://github.com/Pratik543/github-actions-kind-deployment
+
+Express API - Containerized Production Deployment
+  Docker, Caddy, Traefik, TLS, Load Balancing
+  - Containerized a multi-stage Express.js REST API with 5 replicas,
+    load-balanced behind Caddy, with Traefik edge routing and automated
+    Let's Encrypt TLS certificates.
+  - Added Dozzle container log monitoring, Helmet headers, rate limiting,
+    input validation, and health-check endpoints.
+  https://github.com/Pratik543/Express-API
+
+More: BookMyShow DevSecOps, Django Notes CI/CD, Hotstar and Netflix Java
+CI/CD, Go Go Jelly on S3 - https://github.com/Pratik543
+
+
+EDUCATION
+
+Bachelor of Computer Applications (BCA), Computer Science, 2020 - 2023
+Atharva Institute of Information Technology - CGPA 7.97
+https://atharvaiit.co.in/
+
+
+CERTIFICATIONS
+
+DevOps Certification - StarAgile Institute                 https://t.ly/x1siS
+AWS Cloud Certification - StarAgile Institute              https://t.ly/8DOih
+Docker Certification - Scaler Academy                      https://t.ly/ulNoP
+Linux Fundamentals Certification - Great Learning          https://t.ly/MeYE2
+Developer & Technology Virtual Experience - Accenture      https://t.ly/PbWhC
+Software Engineering Job Simulation - Blackbird            https://t.ly/-rsYH
+
+
+INTERESTS
+Open-source DevOps tooling, infrastructure automation, CLI and terminal
+workflows, badminton.
